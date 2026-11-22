@@ -60,6 +60,7 @@ jobs:
           mkdir -p staging/PaniniWoW-Classic
           cp addon/PaniniWoW-Classic/PaniniWoW-Classic.toc staging/PaniniWoW-Classic/
           cp addon/shared/*.lua staging/PaniniWoW-Classic/
+          cp LICENSE NOTICE CREDITS.md staging/PaniniWoW-Classic/
           (
             cd staging
             zip -r ../PaniniWoW-Classic.zip PaniniWoW-Classic
@@ -70,6 +71,7 @@ jobs:
           mkdir -p staging/PaniniWoW-WotLK
           cp addon/PaniniWoW-WotLK/PaniniWoW-WotLK.toc staging/PaniniWoW-WotLK/
           cp addon/shared/*.lua staging/PaniniWoW-WotLK/
+          cp LICENSE NOTICE CREDITS.md staging/PaniniWoW-WotLK/
           (
             cd staging
             zip -r ../PaniniWoW-WotLK.zip PaniniWoW-WotLK
@@ -128,6 +130,9 @@ jobs:
           files: |
             PaniniWoW.dll
             Probe.dll
+            LICENSE
+            NOTICE
+            CREDITS.md
             PaniniWoW-Classic.zip
             PaniniWoW-WotLK.zip
           prerelease: ${{ contains(github.ref_name, 'alpha') || contains(github.ref_name, 'beta') || contains(github.ref_name, 'rc') }}

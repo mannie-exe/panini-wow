@@ -181,3 +181,7 @@ See [CREDITS.md](CREDITS.md) for acknowledgements of the research, tooling, and 
 ## License
 
 [Apache 2.0](LICENSE)
+
+## License and attribution
+
+PaniniWoW is an inherent.design project by inherent.design contributors, licensed under [Apache-2.0](LICENSE). Preserve the [upstream credits](CREDITS.md), source headers, and [NOTICE](NOTICE). Release license and notice files accompany the DLLs and are included in each addon archive.

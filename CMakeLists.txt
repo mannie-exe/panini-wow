@@ -2,7 +2,8 @@ cmake_minimum_required(VERSION 3.25)
 
 project(PaniniWoW
     VERSION 0.1.0
-    DESCRIPTION "Panini projection post-process mod for WoW 1.12.1"
+    DESCRIPTION "Panini projection post-process mod for WoW 1.12.1 and 3.3.5a"
+    HOMEPAGE_URL "https://github.com/mannie-exe/panini-wow"
     LANGUAGES C CXX
 )
 
